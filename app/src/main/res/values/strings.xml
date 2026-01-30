@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="catagories">Catagories</string>
+    <string name="welcome_to_drawer">Welcome to Drawer</string>
+    <string name="homescreen">HomeScreen</string>
+    <string name="catagories_view">Catagories View</string>
+    <string name="open_drawer">Open drawer</string>
+    <string name="close_drawer">Close drawer</string>
+    <string name="settings">Settings</string>
+
+</resources>
